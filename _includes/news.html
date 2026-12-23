@@ -1,35 +1,19 @@
-          
           <div class="news">
             <h2>news</h2>
-            {% if site.news != blank -%} 
-            {%- assign news_size = site.news | size -%}
-            {%- assign news = site.news | reverse -%}
-            <div class="table-responsive">
-              <table class="table table-sm table-borderless">
-              {% for item in news limit: 5 %}
-                <tr>
-                  <th scope="row">{{ item.date | date: "%b %Y" }}</th>
-                  <td>{{ item.content | remove: '<p>' | remove: '</p>' | emojify }}</td>
-                </tr>
-              {%- endfor %}
-              </table>
-            </div>
-            {% if news_size > 5 %}
+            {% assign news = site.news | reverse %}
+            <ul class="news-line">
+              {% for item in news limit: 6 %}
+              <li><span class="when">{% if item.when %}{{ item.when }}{% else %}{{ item.date | date: "%b %Y" }}{% endif %}</span><div>{{ item.content | remove: '<p>' | remove: '</p>' }}</div></li>
+              {% endfor %}
+            </ul>
+            {% if news.size > 6 %}
             <details class="earlier-news">
               <summary>earlier news</summary>
-              <div class="table-responsive">
-                <table class="table table-sm table-borderless">
-                {% for item in news offset: 5 %}
-                  <tr>
-                    <th scope="row">{{ item.date | date: "%b %Y" }}</th>
-                    <td>{{ item.content | remove: '<p>' | remove: '</p>' | emojify }}</td>
-                  </tr>
-                {%- endfor %}
-                </table>
-              </div>
+              <ul class="news-line">
+                {% for item in news offset: 6 %}
+                <li><span class="when">{% if item.when %}{{ item.when }}{% else %}{{ item.date | date: "%b %Y" }}{% endif %}</span><div>{{ item.content | remove: '<p>' | remove: '</p>' }}</div></li>
+                {% endfor %}
+              </ul>
             </details>
             {% endif %}
-          {%- else -%} 
-            <p>No news so far...</p>
-          {%- endif %} 
           </div>
