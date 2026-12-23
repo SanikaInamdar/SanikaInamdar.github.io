@@ -9,7 +9,7 @@ nav_order: 2
 
 <!-- To add an achievement: put a "- **Title.** One line about it." under the right heading. -->
 
-<link rel="stylesheet" href="/assets/css/sections.css">
+<link rel="stylesheet" href="/assets/css/sections.css?v=20261223">
 
 Some of this happened a long time ago, and a resume would have dropped it by now. I am keeping it here because no achievement felt small on the day it happened. Each one made me proud then, and gave me the confidence to try the next thing.
 

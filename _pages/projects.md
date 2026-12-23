@@ -8,7 +8,7 @@ nav_order: 3
 display_categories: [distributed systems, web development, earlier projects]
 ---
 
-<link rel="stylesheet" href="/assets/css/sections.css">
+<link rel="stylesheet" href="/assets/css/sections.css?v=20261223">
 {% for category in page.display_categories %}
 <div class="place"><h2>{{ category | capitalize }}</h2></div>
 {% assign list = site.projects | where: "category", category | sort: "importance" %}

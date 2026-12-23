@@ -10,7 +10,7 @@ nav_order: 1
 <!-- Style: no "I". Start each point with an action verb, and name the technology and the result.
      To add work, put a "- **Short title.** Verb-led description." line under the right #### heading. -->
 
-<link rel="stylesheet" href="/assets/css/sections.css">
+<link rel="stylesheet" href="/assets/css/sections.css?v=20261223">
 
 <div class="jump">
 <a class="main" href="#espressif">Espressif Systems</a> <a href="#rainmaker">ESP RainMaker</a> <a href="#private-agents">ESP Private Agents</a> <a href="#zerocode-ai">ESP ZeroCode AI</a> <a href="#team">Collaboration</a>
