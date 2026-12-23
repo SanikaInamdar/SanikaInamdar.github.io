@@ -123,7 +123,7 @@ Backend engineer on three cloud products for Espressif, the maker of the ESP32 f
 
 <h3 id="zerocode-ai">ESP ZeroCode AI</h3>
 
-[ESP ZeroCode AI](https://developer.espressif.com/blog/2026/11/introducing-esp-zerocode-ai/) is a browser-based studio for building ESP32 products with AI agents. Joined in August 2026 to lead a production-readiness review ahead of a large event.
+[ESP ZeroCode AI](https://developer.espressif.com/blog/2026/11/introducing-esp-zerocode-ai/) is a browser-based studio for building ESP32 products with AI agents. Contributing since September 2026, with an initial focus on production readiness.
 
 <div class="tags"><span>TypeScript</span><span>AWS Lambda</span><span>S3</span><span>CloudWatch</span><span>Terraform</span></div>
 
