@@ -9,14 +9,14 @@ article h2, article h3, article h4 { scroll-margin-top: 80px; }
 .jump a.main { background: var(--global-text-color); border-color: var(--global-text-color); color: var(--global-bg-color); font-weight: 500; }
 
 /* company or place */
-.place { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .2rem 1rem; margin: 4.5rem 0 .8rem; padding-top: 1rem; border-top: 4px solid var(--global-text-color); }
+.place { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .2rem 1rem; margin: 3.5rem 0 .8rem; padding-top: 1rem; border-top: 1px solid var(--global-text-color); }
 .jump + .place { margin-top: 2.5rem; }
-.place h2 { margin: 0; font-size: 2.1rem; font-weight: 700; }
-.place span { font-size: .95rem; font-weight: 500; }
+.place h2 { margin: 0; font-size: 1.6rem; font-weight: 500; }
+.place span { font-size: .92rem; }
 
 /* product */
 .card-box { margin: 1.8rem 0; border: 1px solid var(--global-divider-color); border-radius: 10px; padding: 0 1.4rem 1rem; box-shadow: 0 1px 4px rgba(0, 0, 0, .06); }
-.card-box h3 { margin: 0 -1.4rem 1rem; padding: .85rem 1.4rem; border-radius: 10px 10px 0 0; background: rgba(128, 128, 128, .13); font-size: 1.4rem; font-weight: 500; }
+.card-box h3 { margin: 0 -1.4rem 1rem; padding: .85rem 1.4rem; border-radius: 10px 10px 0 0; background: rgba(128, 128, 128, .13); font-size: 1.2rem; font-weight: 500; }
 
 /* kind of work */
 article h4 { margin: 1.7rem 0 .6rem; color: var(--global-theme-color); font-size: .85rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
@@ -31,7 +31,7 @@ article li strong { font-weight: 500; }
 /* project list */
 .project { padding: 1.3rem 0 1.1rem; border-bottom: 1px solid var(--global-divider-color); }
 .project-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .1rem 1rem; }
-.project h3 { margin: 0 0 .3rem; font-size: 1.3rem; font-weight: 500; }
+.project h3 { margin: 0 0 .3rem; font-size: 1.15rem; font-weight: 500; }
 .project h3 a { color: var(--global-text-color); }
 .project h3 a:hover { color: var(--global-theme-color); text-decoration: none; }
 .project-head span { font-size: .9rem; }
