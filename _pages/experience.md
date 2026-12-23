@@ -151,7 +151,7 @@ Backend engineer on three cloud products for Espressif, the maker of the ESP32 f
 
 <div class="card-box" markdown="1">
 
-<h3 id="team">Collaboration and leadership</h3>
+<h3 id="team">Collaboration</h3>
 
 - **Code review.** Contributed about 250 review comments across 55 merge requests by November 2026.
 - **API standards.** Initiated API design guidelines for the platform and presented them to the engineering team.
