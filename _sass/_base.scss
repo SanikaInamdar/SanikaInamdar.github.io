@@ -716,3 +716,10 @@ progress {
      display: block;
      height: inherit;
  }
+
+// Home page: older news stays folded
+.earlier-news summary {
+  margin: 0 0 1rem 0.3rem;
+  color: var(--global-theme-color);
+  cursor: pointer;
+}

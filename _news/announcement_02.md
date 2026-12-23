@@ -5,5 +5,5 @@ inline: true
 ---
 
 <p>
-  Joined <strong>Azodha</strong> as a Web Developer Intern, migrating the product website from React.js to Next.js (SSR/SSG) and building MongoDB + Node.js APIs.
+  Joined <strong>Azodha</strong> as a Web Developer Intern, leading the migration of its web platform from React to Next.js 13 and building MongoDB + Node.js APIs.
 </p>

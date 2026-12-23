@@ -2,57 +2,22 @@
 layout: page
 title: projects
 permalink: /projects/
-description:
+description: distributed systems and web projects, with papers, code and live links
 nav: true
-nav_order: 2
-display_categories: [distributed systems, web development]
-horizontal: false
+nav_order: 3
+display_categories: [distributed systems, web development, earlier projects]
 ---
 
-<!-- pages/projects.md -->
-<div class="projects">
-{%- if site.enable_project_categories and page.display_categories %}
-  <!-- Display categorized projects -->
-  {%- for category in page.display_categories %}
-  <h2 class="category">{{ category }}</h2>
-  {%- assign categorized_projects = site.projects | where: "category", category -%}
-  {%- assign sorted_projects = categorized_projects | sort: "importance" %}
-  <!-- Generate cards for each project -->
-  {% if page.horizontal -%}
-  <div class="container">
-    <div class="row row-cols-2">
-    {%- for project in sorted_projects -%}
-      {% include projects_horizontal.html %}
-    {%- endfor %}
-    </div>
-  </div>
-  {%- else -%}
-  <div class="grid">
-    {%- for project in sorted_projects -%}
-      {% include projects.html %}
-    {%- endfor %}
-  </div>
-  {%- endif -%}
-  {% endfor %}
-
-{%- else -%}
-<!-- Display projects without categories -->
-  {%- assign sorted_projects = site.projects | sort: "importance" -%}
-  <!-- Generate cards for each project -->
-  {% if page.horizontal -%}
-  <div class="container">
-    <div class="row row-cols-2">
-    {%- for project in sorted_projects -%}
-      {% include projects_horizontal.html %}
-    {%- endfor %}
-    </div>
-  </div>
-  {%- else -%}
-  <div class="grid">
-    {%- for project in sorted_projects -%}
-      {% include projects.html %}
-    {%- endfor %}
-  </div>
-  {%- endif -%}
-{%- endif -%}
+<link rel="stylesheet" href="/assets/css/sections.css">
+{% for category in page.display_categories %}
+<div class="place"><h2>{{ category | capitalize }}</h2></div>
+{% assign list = site.projects | where: "category", category | sort: "importance" %}
+{% for project in list %}
+<div class="project">
+<div class="project-head"><h3><a href="{{ project.url }}">{{ project.title }}</a></h3><span>{{ project.when }}</span></div>
+<p>{{ project.summary }}</p>
+<div class="tags">{% for item in project.stack %}<span>{{ item }}</span>{% endfor %}</div>
+<div class="project-links"><a href="{{ project.url }}">Details</a>{% for link in project.links %} <a href="{{ link.url }}">{{ link.label }}</a>{% endfor %}</div>
 </div>
+{% endfor %}
+{% endfor %}
